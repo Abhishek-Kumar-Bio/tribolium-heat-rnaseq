@@ -1,5 +1,7 @@
 # Chronic heat and the red flour beetle transcriptome: an independent RNA-seq re-analysis
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Abhishek-Kumar-Bio/tribolium-heat-rnaseq/blob/main/notebooks/tribolium_heat_rnaseq.ipynb)
+
 A reproducible, Colab-runnable RNA-seq differential-expression pipeline (**fastp → Salmon → tximport → DESeq2**) applied to public data from *Tribolium castaneum* reared at 33 °C (control) or 37 °C (hot). The results are checked against the published answer key.
 
 > **What this is, and what it is not.** This re-analyses a published dataset (GEO [GSE133570](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133570); Koch & Guillaume 2020, *PLOS Genetics*) with a different toolchain and a random subset of 8 + 8 beetles. Its aim is to show that the pipeline works end to end and that the published signals replicate. It does **not** claim new biology.
