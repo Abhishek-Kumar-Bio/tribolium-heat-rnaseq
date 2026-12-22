@@ -1,0 +1,15 @@
+# large or regenerable data - never commit
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.fa
+*.fna.gz
+salmon_index/
+raw/
+sub/
+trim/
+salmon/
+# Python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
