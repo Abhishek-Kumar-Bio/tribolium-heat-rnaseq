@@ -96,7 +96,8 @@ Among the top hits, *eiger* (the fly TNF ligand; padj 5e-5) and *puckered* (the 
 6. **No decoy-aware index.** A Salmon index with the genome as a decoy would reduce spurious mappings.
 
 ## Reproduce
-1. Open `notebooks/tribolium_heat_rnaseq.ipynb` in Google Colab and choose **Runtime → Run all**. It takes about 1–1.5 h, mostly downloads; each step is cached, so it is safe to rerun after a disconnect.
+1. Open `notebooks/tribolium_heat_rnaseq.ipynb` in Google Colab and choose **Runtime → Run all**. It takes about 1.5–2.5 h depending on ENA's download speed; each step is cached, so it is safe to rerun after a disconnect.
+   *Note:* The results here came from the first run. The notebook in this repo adds two fixes made afterwards: download retries over https/http/ftp, and family summaries and plots on unshrunk fold changes. The DESeq2 model is unchanged; `scripts/make_figures.py` redraws the figures from the saved tables.
 2. The final figures in this repository were redrawn from the saved tables with `python scripts/make_figures.py`. That needs only pandas, numpy and matplotlib, and takes seconds.
 
 ## Repository layout
