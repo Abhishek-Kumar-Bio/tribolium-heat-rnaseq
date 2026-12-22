@@ -1,0 +1,4 @@
+# for scripts/make_figures.py (the pipeline's own tools are installed by the notebook via micromamba)
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
